@@ -21,10 +21,11 @@ node -e "import('./tide.mjs').then(m=>{const g=new m.TideGauge();g.report('Kali 
 
 ## Gno realm
 `realm/senjatide.gno` mirrors the same logic (Submit / Status / Render).
-Honest status: **not yet compiled/deployed** — this VM has no Gno
-toolchain. Deploy steps: install gno v1.8.0, `gno test`, claim testnet
-GNOT at faucet.gno.land (hCaptcha, human step), `gnokey maketx addpkg`
-to Onyx (`onyx-1`), then submit the live link on DoraHacks.
+Compiled + tested with gno v1.8.1: `gno test` PASS, `gno lint` clean.
+Deployer (testnet-only): `g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7`
+Realm path: `gno.land/r/g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7/senjatide`
+Live link after deploy: https://onyx.testnets.gno.land/r/g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7/senjatide
+Demo video: `demo.mp4` (49s).
 
 ## Hackathon
 Gnome Tavern (Gno.land) on DoraHacks — $40,000 GNOT pool

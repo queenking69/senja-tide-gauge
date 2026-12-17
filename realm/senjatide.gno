@@ -19,7 +19,7 @@ type Report struct {
 var stations = map[string][]Report{}
 
 // Submit records (or replaces) one report per reporter per station.
-func Submit(station, reporter string, cm int) string {
+func Submit(_ realm, station, reporter string, cm int) string {
 	if station == "" || reporter == "" || cm < 0 || cm > 500 {
 		panic("invalid report")
 	}
