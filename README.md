@@ -24,7 +24,7 @@ node -e "import('./tide.mjs').then(m=>{const g=new m.TideGauge();g.report('Kali 
 Compiled + tested with gno v1.8.1: `gno test` PASS, `gno lint` clean.
 Deployer (testnet-only): `g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7`
 Realm path: `gno.land/r/g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7/senjatide`
-Live link after deploy: https://onyx.testnets.gno.land/r/g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7/senjatide
+Live deployment (Onyx testnet, deployed 17 Dec 2026, height 1924857, tx ol/MkS04t39nNIfVnkomCWm8MvPGST3R48zEeE+ue50=): https://onyx.testnets.gno.land/r/g1mvlse57r456s2zjm7gdr79zl7mmsmy8mlkucl7/senjatide
 Demo video: `demo.mp4` (49s).
 
 ## Hackathon
